@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Игра Угадай число</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h1>Угадай число</h1>
+
+    <div class="difficulty">
+        <label>Уровень сложности:
+            <select id="difficulty">
+                <option value="easy">Легкий (1–50)</option>
+                <option value="medium" selected>Средний (1–100)</option>
+                <option value="hard">Сложный (1–200)</option>
+            </select>
+        </label>
+    </div>
+
+    <div class="input-section">
+        <input type="number" id="guess-input" placeholder="Введите число">
+        <button id="guess-btn">Угадать</button>
+    </div>
+
+    <div id="message"></div>
+    <div id="attempts"></div>
+
+    <button id="restart-btn" class="hidden">Начать заново</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

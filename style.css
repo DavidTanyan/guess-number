@@ -1,0 +1,107 @@
+/* Основные настройки страницы */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Контейнер игры */
+.game-container {
+    background: #ffffff;
+    width: 400px;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Заголовок */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Секция выбора сложности */
+.difficulty {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+select {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Поле ввода и кнопка */
+.input-section {
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    padding: 10px 12px;
+    width: 180px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 5px rgba(78, 115, 223, 0.5);
+}
+
+button {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    background: #4e73df;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2e59d9;
+}
+
+/* Сообщение */
+#message {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Попытки */
+#attempts {
+    margin-top: 10px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Кнопка "Начать заново" */
+#restart-btn {
+    margin-top: 20px;
+    background: #1cc88a;
+}
+
+#restart-btn:hover {
+    background: #17a673;
+}
+
+/* Скрытие элементов */
+.hidden {
+    display: none;
+}
